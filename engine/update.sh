@@ -65,6 +65,9 @@ for n in $NAMES; do
 done
 (( ${#TAG} > 0 )) || { echo "Nothing new."; (( ${#FAILED} == 0 )); exit; }
 
+# Build failures stay failures whatever the checks below decide.
+BUILD_FAILED=($FAILED)
+
 # 2. Check. The engine is the new build or the published one.
 ENGINE=${BIN[engine]:-}
 [[ -n $ENGINE ]] || ENGINE=$(fetch engine)
@@ -76,15 +79,32 @@ for n in ${(k)TAG}; do
   else FAILED+=$n; fi
 done
 if [[ -n ${BIN[engine]:-} ]]; then
-  # A new engine has to work with every bridge Kalm may run: the ones that
-  # just passed, and the published ones for the rest.
-  pairs=()
-  for b in ${(k)PASSED}; do pairs+="$b=${PASSED[$b]}"; done
-  for b in $(jq -r '.bridges | keys[]' "$MANIFEST"); do
-    [[ -n ${PASSED[$b]:-} ]] || pairs+="$b=$(fetch $b)"
-  done
-  if (( ${#pairs} > 0 )) && "$HERE/smoke.sh" "$ENGINE" $pairs; then PUBLISH+=(engine ${TAG[engine]} ${BIN[engine]})
-  else FAILED+=engine; fi
+  # A new engine has to work with every bridge Kalm may run.
+  # Two runs, since one bridge can't be registered twice: the published versions (what a Mac
+  # keeps when its own update of a bridge is skipped or rolled back), then the new builds.
+  published=()
+  for b in $(jq -r '.bridges | keys[]' "$MANIFEST"); do published+="$b=$(fetch $b)"; done
+  built=()
+  for b in ${(k)PASSED}; do built+="$b=${PASSED[$b]}"; done
+  if (( ${#published} + ${#built} > 0 )) \
+     && { (( ${#published} == 0 )) || "$HERE/smoke.sh" "$ENGINE" $published; } \
+     && { (( ${#built} == 0 )) || "$HERE/smoke.sh" "$ENGINE" $built; }; then PUBLISH+=(engine ${TAG[engine]} ${BIN[engine]})
+  else
+    # The new engine stays out, so every new bridge is judged again against the engine
+    # engine.json keeps: one that failed only because of the new engine can still go out.
+    FAILED=($BUILD_FAILED engine)
+    kept=()
+    if [[ -n $(jq -r '.engine.url // empty' "$MANIFEST") ]]; then
+      published_engine=$(fetch engine)
+      for b in ${(k)TAG}; do
+        [[ $b == engine ]] && continue
+        if "$HERE/smoke.sh" "$published_engine" "$b=${BIN[$b]}"; then kept+=($b ${TAG[$b]} ${BIN[$b]}); else FAILED+=$b; fi
+      done
+    else
+      for b in ${(k)TAG}; do [[ $b == engine ]] || FAILED+=$b; done
+    fi
+    PUBLISH=($kept)
+  fi
 fi
 
 # 3. Publish what passed.
