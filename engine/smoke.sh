@@ -101,9 +101,11 @@ for pair in "$@"; do
   wait_for "http://127.0.0.1:$port/_matrix/mau/ready" 60 || fail "$name did not become ready"
 
   as_token=$(awk '/^as_token:/ {print $2}' "$dir/registration.yaml")
+  # The appservice id is the bridge's own ("facebook" for meta), not Kalm's name for it.
+  as_id=$(awk '/^id:/ {print $2}' "$dir/registration.yaml")
   curl -sf -X POST -H "Authorization: Bearer $as_token" -H "Content-Type: application/json" \
     -d '{"transaction_id":"smoke"}' \
-    "http://127.0.0.1:$HS_PORT/_matrix/client/v1/appservice/$name/ping" >/dev/null \
+    "http://127.0.0.1:$HS_PORT/_matrix/client/v1/appservice/$as_id/ping" >/dev/null \
     || fail "$name: the appservice ping failed"
 
   flows=$(curl -sf -H "Authorization: Bearer $SECRET" \
