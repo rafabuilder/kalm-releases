@@ -1,0 +1,19 @@
+{
+  "engine": {
+    "version": "v2.1.0",
+    "url": "https://github.com/rafabuilder/kalm-releases/releases/download/engine-2026-11-28/tuwunel-v2.1.0-darwin-arm64",
+    "sha256": "f2e6fba7ee903f3993b11760b1a681104c20fe072bc33f34a0846aa3fb15492d"
+  },
+  "bridges": {
+    "telegram": {
+      "version": "v0.2611.0",
+      "url": "https://github.com/rafabuilder/kalm-releases/releases/download/engine-2026-11-28/mautrix-telegram-v0.2611.0-darwin-arm64",
+      "sha256": "68219b04760d07cf5c4f0939b7ee5c24dea0bf926c62a095e72492ce597b0635"
+    },
+    "whatsapp": {
+      "version": "v0.2611.0",
+      "url": "https://github.com/rafabuilder/kalm-releases/releases/download/engine-2026-11-28/mautrix-whatsapp-v0.2611.0-darwin-arm64",
+      "sha256": "d2d5912f44a4a1bea6d0ceb645e0b940e001e2db9bdf94ff42c9ede4b4e53436"
+    }
+  }
+}
