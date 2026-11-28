@@ -1,0 +1,32 @@
+# Installed in rafabuilder/kalm-releases as .github/workflows/engine.yml by
+# scripts/engine/install-workflow.sh in the Kalm repo. Edit it there.
+name: Engine
+on:
+  schedule:
+    - cron: "17 5 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: engine
+jobs:
+  update:
+    runs-on: macos-15
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version: stable
+          cache: false
+      - name: Tools
+        run: |
+          rustup toolchain install 1.97.1 --profile minimal
+          brew install protobuf cmake
+      - name: Build, check and publish what changed
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RELEASES_DIR: ${{ github.workspace }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          engine/update.sh
