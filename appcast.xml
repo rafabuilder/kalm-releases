@@ -5,6 +5,15 @@
     <link>https://rafabuilder.github.io/kalm-releases/appcast.xml</link>
     <language>en</language>
     <item>
+      <title>0.3.22</title>
+      <pubDate>Mon, 07 Dec 2026 11:27:04 +0000</pubDate>
+      <sparkle:version>46</sparkle:version>
+      <sparkle:shortVersionString>0.3.22</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:releaseNotesLink>https://github.com/rafabuilder/kalm-releases/releases/tag/v0.3.22</sparkle:releaseNotesLink>
+      <enclosure url="https://github.com/rafabuilder/kalm-releases/releases/download/v0.3.22/Kalm-0.3.22.dmg" type="application/octet-stream" sparkle:edSignature="p7mYOZyH57UZI2hMb6/nz5lqKY7cgtQGAzfHYGDR2MiVLAmsk2xRqu2ZB2u0+3+37+ybgFi7B/T7+V1nQVPpDA==" length="26775497" />
+    </item>
+    <item>
       <title>0.3.21</title>
       <pubDate>Mon, 07 Dec 2026 10:22:56 +0000</pubDate>
       <sparkle:version>45</sparkle:version>
