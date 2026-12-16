@@ -1,8 +1,8 @@
 {
   "engine": {
-    "version": "v2.1.0",
-    "url": "https://github.com/rafabuilder/kalm-releases/releases/download/engine-2026-11-28/tuwunel-v2.1.0-darwin-arm64",
-    "sha256": "f2e6fba7ee903f3993b11760b1a681104c20fe072bc33f34a0846aa3fb15492d"
+    "version": "v2.1.1",
+    "url": "https://github.com/rafabuilder/kalm-releases/releases/download/engine-2026-12-16/tuwunel-v2.1.1-darwin-arm64",
+    "sha256": "55778f11058b11519ba8e9177172f45cfd614156d9d19258a803f57f35de80f2"
   },
   "bridges": {
     "telegram": {
