@@ -6,34 +6,34 @@
   },
   "bridges": {
     "telegram": {
-      "version": "v0.2611.0",
-      "url": "https://github.com/rafabuilder/kalm-releases/releases/download/engine-2026-11-28/mautrix-telegram-v0.2611.0-darwin-arm64",
-      "sha256": "68219b04760d07cf5c4f0939b7ee5c24dea0bf926c62a095e72492ce597b0635"
+      "version": "v0.2612.0",
+      "url": "https://github.com/rafabuilder/kalm-releases/releases/download/engine-2026-12-17/mautrix-telegram-v0.2612.0-darwin-arm64",
+      "sha256": "6f00db632a4405c17adec648d242f6e575fa52836d0795b2469118e781e3ea6c"
     },
     "whatsapp": {
-      "version": "v0.2611.0",
-      "url": "https://github.com/rafabuilder/kalm-releases/releases/download/engine-2026-11-28/mautrix-whatsapp-v0.2611.0-darwin-arm64",
-      "sha256": "d2d5912f44a4a1bea6d0ceb645e0b940e001e2db9bdf94ff42c9ede4b4e53436"
+      "version": "v0.2612.0",
+      "url": "https://github.com/rafabuilder/kalm-releases/releases/download/engine-2026-12-17/mautrix-whatsapp-v0.2612.0-darwin-arm64",
+      "sha256": "06cf4e0c1ed07494ec1c9729072290b6163c5b9db31dac202431a41cae6513c6"
     },
     "gmessages": {
-      "version": "v0.2611.0",
-      "url": "https://github.com/rafabuilder/kalm-releases/releases/download/engine-2026-11-28/mautrix-gmessages-v0.2611.0-darwin-arm64",
-      "sha256": "1fcd7c1cb4b1b95ad5f32856ba923aefe49cae4f28e898beb5a56bd5c8faad69"
+      "version": "v0.2612.0",
+      "url": "https://github.com/rafabuilder/kalm-releases/releases/download/engine-2026-12-17/mautrix-gmessages-v0.2612.0-darwin-arm64",
+      "sha256": "c1d16f0aa759d84bcec6d2d08e0d4d1e2655c4d4dcfef060b41916a6db66697a"
     },
     "signal": {
-      "version": "v0.2611.0",
-      "url": "https://github.com/rafabuilder/kalm-releases/releases/download/engine-2026-11-28/mautrix-signal-v0.2611.0-darwin-arm64",
-      "sha256": "9fb933e00f42f6dfafefd4d83823e989c82fa0ae43946b86c71b35f3bf82f492"
+      "version": "v0.2612.0",
+      "url": "https://github.com/rafabuilder/kalm-releases/releases/download/engine-2026-12-17/mautrix-signal-v0.2612.0-darwin-arm64",
+      "sha256": "3b3ee862219093b9b0a5ed899fbeb093496e542f4fc1194ac316916ac21c15df"
     },
     "slack": {
-      "version": "v0.2611.0",
-      "url": "https://github.com/rafabuilder/kalm-releases/releases/download/engine-2026-11-28/mautrix-slack-v0.2611.0-darwin-arm64",
-      "sha256": "25b66e8440db0abc18deca01a1a4094ad537a7b91553ab7045cbc021d0f699b0"
+      "version": "v0.2612.0",
+      "url": "https://github.com/rafabuilder/kalm-releases/releases/download/engine-2026-12-17/mautrix-slack-v0.2612.0-darwin-arm64",
+      "sha256": "ee7c5a88185ec6290a8a2fb0a302db3b89c064115c4c53dd06f7282eb5b8ccc3"
     },
     "twitter": {
-      "version": "v0.2609.0",
-      "url": "https://github.com/rafabuilder/kalm-releases/releases/download/engine-2026-11-28/mautrix-twitter-v0.2609.0-darwin-arm64",
-      "sha256": "373c3f4caf63d91c29d712430128f816ee6094c66aa3cbf424a7cd05b5ebadb4"
+      "version": "v0.2612.0",
+      "url": "https://github.com/rafabuilder/kalm-releases/releases/download/engine-2026-12-17/mautrix-twitter-v0.2612.0-darwin-arm64",
+      "sha256": "b90a6a677376b1051b88313ee38a0f7f1c32ff894139035742f2d65cc5ffbb16"
     },
     "linkedin": {
       "version": "v0.2611.0",
@@ -41,14 +41,14 @@
       "sha256": "3f4a10b18a2338a235a49d4fff6f4287210d0c2a7512d20d4c18696dc58013f8"
     },
     "instagram": {
-      "version": "v0.2611.0",
-      "url": "https://github.com/rafabuilder/kalm-releases/releases/download/engine-2026-11-28/mautrix-instagram-v0.2611.0-darwin-arm64",
-      "sha256": "c8c6c0a791b1b89003627027c8fb99303ef88f4bcde6b21c3ed45a1ba77e0a84"
+      "version": "v0.2612.0",
+      "url": "https://github.com/rafabuilder/kalm-releases/releases/download/engine-2026-12-17/mautrix-instagram-v0.2612.0-darwin-arm64",
+      "sha256": "40ffe9f1ac51268fb6bfc27e64c21a4a4d6e2c95367bb80a5d0f056a0dd1da83"
     },
     "meta": {
-      "version": "v0.2611.0",
-      "url": "https://github.com/rafabuilder/kalm-releases/releases/download/engine-2026-11-28/mautrix-meta-v0.2611.0-darwin-arm64",
-      "sha256": "4da4fb887ecbb875a92968e11a99430a5aa085611786133f7edb1ad893524300"
+      "version": "v0.2612.0",
+      "url": "https://github.com/rafabuilder/kalm-releases/releases/download/engine-2026-12-17/mautrix-meta-v0.2612.0-darwin-arm64",
+      "sha256": "41b2859c003c43e826f2820ae4c45e29edc3558670c48a2301cef3de091395df"
     }
   }
 }
